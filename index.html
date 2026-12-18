@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SapaPublik: Sistem aspirasi dan pelayanan publik</title>
+    <meta name="description" content="Kirim laporan dengan foto dan lokasi. Anda langsung mendapat nomor tiket dan bisa melihat setiap perubahan statusnya.">
+
+    <link rel="icon" type="image/png" href="./SAPAPUBLIK_FAVICON.png">
+    <link rel="apple-touch-icon" href="./SAPAPUBLIK_FAVICON.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="landing.css">
+
+    <script>
+        document.documentElement.classList.add('js');
+    </script>
+</head>
+
+<body class="landing">
+
+    <a href="#konten-utama" class="skip-link">Lewati ke konten</a>
+
+    <div id="navSentinel" style="position:absolute; top:80px; left:0; width:1px; height:1px;"></div>
+
+    <header class="l-nav" id="nav">
+        <div class="l-nav-in">
+            <a href="#beranda" class="l-brand" aria-label="SapaPublik, kembali ke atas">
+                <img src="./SAPAPUBLIK_LOGO.png" alt="Logo SapaPublik" width="38" height="38" onerror="this.replaceWith(Object.assign(document.createElement('span'), {className: 'brand-fallback', textContent: 'S'}));">
+                <span class="l-brand-name">SapaPublik</span>
+            </a>
+
+            <button type="button" class="l-nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Buka menu navigasi">
+                <i class="ph ph-list" aria-hidden="true"></i>
+            </button>
+
+            <nav class="l-links" id="navLinks" aria-label="Menu utama">
+                <a href="#layanan" data-section="layanan">Layanan</a>
+                <a href="#cara" data-section="cara">Cara kerja</a>
+                <a href="#faq" data-section="faq">Tanya jawab</a>
+                <a href="#masuk" class="btn" id="navCta">Masuk</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="konten-utama" tabindex="-1">
+
+        <section class="l-hero" id="beranda">
+            <div class="l-wrap l-hero-grid">
+                <div class="l-hero-content">
+                    <h1>Laporkan masalah layanan publik, pantau sampai selesai</h1>
+                    <p>
+                        Kirim laporan dengan foto dan lokasi. Anda langsung mendapat nomor tiket dan bisa melihat setiap perubahan statusnya.
+                    </p>
+
+                    <div class="l-hero-cta">
+                        <a href="#masuk" class="btn btn-hero-primary">Buat laporan</a>
+                        <a href="#cara" class="l-text-link">Lihat cara kerja</a>
+                    </div>
+                </div>
+
+                <div class="l-hero-visual" aria-hidden="true"></div>
+            </div>
+        </section>
+
+        <section class="l-track-sec" id="pantau" aria-label="Pantau Laporan Anda">
+            <div class="l-wrap l-track-grid">
+                <div class="l-track-copy rv">
+                    <span class="l-eyebrow">Pelacakan transparan</span>
+                    <h2 class="l-h2">Pantau Laporan Anda</h2>
+                    <p class="l-lead">
+                        Setiap laporan langsung mendapat kode tiket unik. Anda bisa memantau progres verifikasi hingga penanganan lapangan secara real-time.
+                    </p>
+                </div>
+
+                <div class="l-track-card-wrap rv">
+                    <div class="hero-ticket-card">
+                        <div class="htc-top">
+                            <div>
+                                <span class="htc-sample-label">Contoh tampilan</span>
+                                <span class="htc-label">Kode tiket</span>
+                                <strong class="htc-code">PGD-2027-0418</strong>
+                            </div>
+                            <span class="htc-badge">Sedang Diproses</span>
+                        </div>
+                        <div class="htc-title">Perbaikan lampu jalan dan drainase Jl. Merdeka</div>
+                        <div class="htc-meta">
+                            <span><i class="ph ph-map-pin"></i> Kec. Semarang Tengah</span>
+                            <span><i class="ph ph-clock"></i> Ditangani dalam 2 hari kerja</span>
+                        </div>
+                        <div class="htc-progress">
+                            <div class="htc-bar"><span style="width: 68%;"></span></div>
+                            <div class="htc-steps">
+                                <span class="done">Laporan diterima</span>
+                                <span class="done">Verifikasi petugas</span>
+                                <span class="active">Penanganan lapangan</span>
+                                <span>Selesai</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="l-flow-band">
+        <section class="l-sec l-svc-sec" id="layanan">
+            <div class="l-wrap">
+
+                <div class="l-head rv">
+                    <div>
+                        <h2 class="l-h2">Pilih kategori layanan publik</h2>
+                    </div>
+
+                    <p class="l-lead">
+                        Setiap laporan langsung mendapat nomor tiket unik. Awalan kode mengarahkan tiket ke dinas terkait agar penanganan lebih tepat sasaran.
+                    </p>
+                </div>
+
+                <div class="tk-grid">
+
+                    <article class="tk tk-1 rv">
+                        <div class="tk-card-top">
+                            <div class="tk-icon"><i class="ph ph-wrench" aria-hidden="true"></i></div>
+                            <span class="tk-code-pill">PGD-●●●●●</span>
+                        </div>
+
+                        <div class="tk-body">
+                            <h3>Pengaduan infrastruktur</h3>
+                            <p>Jalan rusak, lampu jalan padam, saluran tersumbat, atau fasilitas umum bermasalah.</p>
+
+                            <dl class="tk-meta">
+                                <div>
+                                    <dt>Ditangani dalam</dt>
+                                    <dd>Maksimal 3 hari kerja</dd>
+                                </div>
+                                <div>
+                                    <dt>Siapkan</dt>
+                                    <dd>Titik lokasi dan foto kondisi</dd>
+                                </div>
+                            </dl>
+
+                            <a href="#masuk" class="tk-cta">
+                                Buat pengaduan <span aria-hidden="true">→</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="tk tk-2 rv">
+                        <div class="tk-card-top">
+                            <div class="tk-icon"><i class="ph ph-file-text" aria-hidden="true"></i></div>
+                            <span class="tk-code-pill">PRZ-●●●●●</span>
+                        </div>
+
+                        <div class="tk-body">
+                            <h3>Perizinan dan surat</h3>
+                            <p>Surat keterangan domisili, izin usaha mikro, atau dokumen administrasi kelurahan lainnya.</p>
+
+                            <dl class="tk-meta">
+                                <div>
+                                    <dt>Ditangani dalam</dt>
+                                    <dd>1 sampai 3 hari kerja</dd>
+                                </div>
+                                <div>
+                                    <dt>Siapkan</dt>
+                                    <dd>KTP aktif dan keperluan jelas</dd>
+                                </div>
+                            </dl>
+
+                            <a href="#masuk" class="tk-cta">
+                                Ajukan surat <span aria-hidden="true">→</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="tk tk-3 rv">
+                        <div class="tk-card-top">
+                            <div class="tk-icon"><i class="ph ph-hand-heart" aria-hidden="true"></i></div>
+                            <span class="tk-code-pill">BNS-●●●●●</span>
+                        </div>
+
+                        <div class="tk-body">
+                            <h3>Verifikasi bansos</h3>
+                            <p>Peninjauan ulang status kepesertaan serta pemutakhiran data bantuan sosial daerah.</p>
+
+                            <dl class="tk-meta">
+                                <div>
+                                    <dt>Ditangani dalam</dt>
+                                    <dd>3 sampai 5 hari kerja</dd>
+                                </div>
+                                <div>
+                                    <dt>Siapkan</dt>
+                                    <dd>NIK terdaftar dan alasan jelas</dd>
+                                </div>
+                            </dl>
+
+                            <a href="#masuk" class="tk-cta">
+                                Ajukan pengecekan bansos <span aria-hidden="true">→</span>
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="l-sec l-track" id="cara">
+            <div class="l-wrap l-track-grid">
+
+                <div class="l-sticky rv">
+                    <h2 class="l-h2">Cara kerja layanan</h2>
+                    <p class="l-lead">
+                        Setiap tahapan tercatat dengan stempel waktu yang dapat Anda lacak mandiri melalui kode tiket.
+                    </p>
+                </div>
+
+                <div>
+                    <ol class="tr-list">
+                        <li class="tr-item rv">
+                            <h3>Laporan diterima</h3>
+                            <p>Isi lokasi pada peta, jelaskan kronologi, dan lampirkan foto bukti. Nomor tiket langsung diterbitkan.</p>
+                        </li>
+
+                        <li class="tr-item rv">
+                            <h3>Verifikasi petugas</h3>
+                            <p>Petugas memeriksa kelengkapan laporan dan meneruskannya ke satuan kerja berwenang.</p>
+                        </li>
+
+                        <li class="tr-item rv">
+                            <h3>Penanganan lapangan</h3>
+                            <p>Tim lapangan menindaklanjuti laporan dan memperbarui progres di portal warga.</p>
+                        </li>
+
+                        <li class="tr-item rv">
+                            <h3>Selesai</h3>
+                            <p>Petugas menutup tiket beserta foto hasil penanganan, lalu Anda dapat memberi penilaian ulasan.</p>
+                        </li>
+                    </ol>
+
+                    <p class="l-note rv">
+                        Bila laporan ditolak, petugas wajib mencantumkan alasan yang jelas agar tetap dapat ditinjau warga.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="l-sec l-faq-sec" id="faq">
+            <div class="l-wrap l-faq-grid">
+
+                <div class="rv">
+                    <h2 class="l-h2">Pertanyaan yang sering diajukan</h2>
+                    <p class="l-lead">Panduan singkat seputar penggunaan portal SapaPublik bagi warga dan petugas.</p>
+                </div>
+
+                <div class="l-faq rv">
+
+                    <details>
+                        <summary>Siapa yang bisa membuat laporan di SapaPublik?</summary>
+                        <p>Seluruh warga yang telah mendaftarkan akun SapaPublik dan melengkapi data profil termasuk NIK aktif.</p>
+                    </details>
+
+                    <details>
+                        <summary>Bagaimana cara masuk ke akun?</summary>
+                        <p>Gunakan email dan kata sandi yang terdaftar. Untuk pendaftaran baru, lengkapi nama sesuai KTP dan 16 digit NIK.</p>
+                    </details>
+
+                    <details>
+                        <summary>Foto seperti apa yang bisa dilampirkan?</summary>
+                        <p>Anda dapat mengunggah foto JPG atau PNG maksimal 4 MB, atau mengambil foto langsung dari kamera dengan penanda lokasi dan waktu.</p>
+                    </details>
+
+                    <details id="privasi">
+                        <summary>Apakah orang lain bisa melihat laporan dan NIK saya?</summary>
+                        <p>Rincian tiket dan identitas pelapor hanya dapat diakses oleh pemilik laporan dan petugas dinas yang berwenang. Data NIK disimpan terpisah di profil akun Anda.</p>
+                    </details>
+
+                </div>
+            </div>
+        </section>
+        </div>
+
+        <section class="l-login" id="masuk">
+            <div class="l-wrap l-login-grid">
+
+                <div class="rv">
+                    <h2>Satu akun untuk semua laporan</h2>
+
+                    <p class="l-lead">
+                        Gunakan email dan kata sandi untuk mengakses layanan warga maupun panel petugas dinas.
+                    </p>
+
+                    <ol>
+                        <li>Buat akun warga atau masuk menggunakan email terdaftar</li>
+                        <li>Pilih kategori layanan dan lengkapi lokasi serta bukti foto</li>
+                        <li>Pantau perubahan status tiket dan berikan ulasan setelah selesai</li>
+                    </ol>
+                </div>
+
+                <div class="l-card rv">
+
+                    <div class="tabs" role="tablist">
+                        <button
+                            type="button"
+                            class="tab-btn active"
+                            id="tabCitizen"
+                            role="tab"
+                            aria-selected="true"
+                            onclick="switchTab('citizen')"
+                        >
+                            Warga
+                        </button>
+
+                        <button
+                            type="button"
+                            class="tab-btn"
+                            id="tabOfficer"
+                            role="tab"
+                            aria-selected="false"
+                            onclick="switchTab('officer')"
+                        >
+                            Petugas ASN
+                        </button>
+                    </div>
+
+                    <div id="citizenSection">
+
+                        <h3>Akun warga</h3>
+                        <p class="sub">
+                            Masukkan email dan kata sandi Anda untuk membuka portal warga.
+                        </p>
+
+                        <div class="auth-summary" id="citizenErrorSummary" role="alert" aria-live="polite" hidden></div>
+
+                        <form onsubmit="handleCitizenLogin(event)" novalidate>
+
+                            <div class="form-group">
+                                <label class="form-label" for="citizenEmail">Email</label>
+                                <input
+                                    type="email"
+                                    id="citizenEmail"
+                                    class="form-control"
+                                    placeholder="nama@email.com"
+                                    required
+                                    autocomplete="email"
+                                    aria-describedby="errCitizenEmail"
+                                >
+                                <p class="field-error" id="errCitizenEmail" role="alert"></p>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="citizenName">
+                                    Nama lengkap sesuai KTP
+                                </label>
+                                <input
+                                    type="text"
+                                    id="citizenName"
+                                    class="form-control"
+                                    placeholder="Contoh: Agus Santoso"
+                                    autocomplete="name"
+                                    aria-describedby="errCitizenName"
+                                >
+                                <p class="field-error" id="errCitizenName" role="alert"></p>
+                            </div>
+
+                            <div class="form-group">
+                                <div class="form-label-row">
+                                    <label class="form-label" for="citizenNik">NIK</label>
+                                    <span class="form-hint" id="nikCounter">0 / 16</span>
+                                </div>
+
+                                <input
+                                    type="text"
+                                    id="citizenNik"
+                                    class="form-control font-mono"
+                                    placeholder="0000 00 000000 0000"
+                                    maxlength="22"
+                                    inputmode="numeric"
+                                    oninput="formatAndDecodeNik(this)"
+                                    autocomplete="off"
+                                    aria-describedby="nikHelp errCitizenNik"
+                                >
+                                <p class="field-help" id="nikHelp">16 digit sesuai KTP</p>
+                                <p class="field-error" id="errCitizenNik" role="alert"></p>
+
+                                <div class="nik-badge-box" id="nikBadge">
+                                    <span id="nikDecodedText"></span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="citizenPassword">
+                                    Kata sandi
+                                </label>
+
+                                <div class="password-wrap">
+                                    <input
+                                        type="password"
+                                        id="citizenPassword"
+                                        class="form-control"
+                                        placeholder="Masukkan kata sandi"
+                                        required
+                                        autocomplete="current-password"
+                                        aria-describedby="errCitizenPassword"
+                                    >
+                                    <button type="button" class="pw-toggle" onclick="togglePasswordVisibility('citizenPassword', this)" aria-pressed="false" aria-label="Tampilkan kata sandi">
+                                        <i class="ph ph-eye" aria-hidden="true"></i>
+                                    </button>
+                                </div>
+                                <p class="field-error" id="errCitizenPassword" role="alert"></p>
+                            </div>
+
+                            <div class="auth-aux-links">
+                                <button type="button" class="demo-link" onclick="handleForgotPassword()">Lupa kata sandi</button>
+                                <a href="#faq" class="demo-link">Butuh bantuan?</a>
+                            </div>
+
+                            <button
+                                type="submit"
+                                class="btn-submit"
+                                id="citizenSubmitBtn"
+                                aria-busy="false"
+                            >
+                                Masuk
+                            </button>
+
+                        </form>
+
+                        <div class="demo-bar">
+                            <span>Belum punya akun?</span>
+                            <button
+                                type="button"
+                                class="demo-link"
+                                onclick="toggleCitizenMode()"
+                                id="citizenModeToggle"
+                            >
+                                Daftar akun
+                            </button>
+                        </div>
+
+                    </div>
+
+                    <div id="officerSection" style="display: none;">
+
+                        <h3>Akun petugas</h3>
+                        <p class="sub">
+                            Gunakan email akun dinas, NIP, satuan kerja, dan kata sandi yang telah didaftarkan administrator.
+                        </p>
+
+                        <div class="auth-summary" id="officerErrorSummary" role="alert" aria-live="polite" hidden></div>
+
+                        <form onsubmit="handleOfficerLogin(event)" novalidate>
+
+                            <div class="form-group">
+                                <label class="form-label" for="officerEmail">
+                                    Email akun dinas
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="officerEmail"
+                                    class="form-control"
+                                    placeholder="email petugas"
+                                    required
+                                    autocomplete="username"
+                                    aria-describedby="errOfficerEmail"
+                                >
+                                <p class="field-error" id="errOfficerEmail" role="alert"></p>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="officerNip">NIP</label>
+
+                                <input
+                                    type="text"
+                                    id="officerNip"
+                                    class="form-control font-mono"
+                                    inputmode="numeric"
+                                    required
+                                    autocomplete="off"
+                                    placeholder="Masukkan NIP"
+                                    autocorrect="off"
+                                    autocapitalize="off"
+                                    spellcheck="false"
+                                    aria-describedby="errOfficerNip"
+                                >
+                                <p class="field-error" id="errOfficerNip" role="alert"></p>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="officerDept">
+                                    Satuan kerja
+                                </label>
+
+                                <select id="officerDept" class="form-control">
+                                    <option>Dinas Bina Marga &amp; Penataan Ruang</option>
+                                    <option>Dinas Kependudukan &amp; Pencatatan Sipil</option>
+                                    <option>Dinas Perhubungan &amp; Penerangan Jalan</option>
+                                    <option>Satuan Polisi Pamong Praja</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="officerPass">
+                                    Kata sandi
+                                </label>
+
+                                <div class="password-wrap">
+                                    <input
+                                        type="password"
+                                        id="officerPass"
+                                        class="form-control"
+                                        required
+                                        autocomplete="current-password"
+                                        placeholder="Masukkan kata sandi"
+                                        aria-describedby="errOfficerPass"
+                                    >
+                                    <button type="button" class="pw-toggle" onclick="togglePasswordVisibility('officerPass', this)" aria-pressed="false" aria-label="Tampilkan kata sandi">
+                                        <i class="ph ph-eye" aria-hidden="true"></i>
+                                    </button>
+                                </div>
+                                <p class="field-error" id="errOfficerPass" role="alert"></p>
+                            </div>
+
+                            <button type="submit" class="btn-submit" aria-busy="false">
+                                Masuk
+                            </button>
+
+                        </form>
+
+                        <div class="demo-bar">
+                            <span>Akun petugas disiapkan oleh administrator.</span>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="l-foot" id="tentang">
+        <div class="l-wrap">
+            <div class="l-foot-cols">
+                <div class="l-foot-col">
+                    <strong>SapaPublik</strong>
+                    <p>Portal aspirasi dan pelayanan publik untuk pengaduan infrastruktur, perizinan surat, dan verifikasi bantuan sosial.</p>
+                </div>
+
+                <div class="l-foot-col">
+                    <strong>Bantuan dan panduan</strong>
+                    <ul>
+                        <li><a href="#faq">Tanya jawab</a></li>
+                        <li><a href="#cara">Cara kerja layanan</a></li>
+                        <li><button type="button" class="l-linkbtn" onclick="goOfficer()">Akses petugas</button></li>
+                    </ul>
+                </div>
+
+                <div class="l-foot-col">
+                    <strong>Privasi dan aksesibilitas</strong>
+                    <ul>
+                        <li><a href="#privasi">Perlindungan data dan NIK</a></li>
+                        <li><a href="#konten-utama">Navigasi keyboard tersedia</a></li>
+                    </ul>
+                </div>
+
+                <div class="l-foot-col">
+                    <strong>Keterbukaan publik</strong>
+                    <ul>
+                        <li><a href="#layanan">Kategori layanan</a></li>
+                        <li><a href="#beranda">Kembali ke atas</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <nav class="l-bottom-nav" id="bottomNav" aria-label="Navigasi cepat">
+        <a href="#layanan" class="l-bottom-item" data-section="layanan">
+            <span class="l-bottom-icon"><i class="ph ph-squares-four" aria-hidden="true"></i></span>
+            <span class="l-bottom-label">Layanan</span>
+        </a>
+        <a href="#cara" class="l-bottom-item" data-section="cara">
+            <span class="l-bottom-icon"><i class="ph ph-list-numbers" aria-hidden="true"></i></span>
+            <span class="l-bottom-label">Cara kerja</span>
+        </a>
+        <a href="#faq" class="l-bottom-item" data-section="faq">
+            <span class="l-bottom-icon"><i class="ph ph-question" aria-hidden="true"></i></span>
+            <span class="l-bottom-label">FAQ</span>
+        </a>
+        <a href="#masuk" class="l-bottom-item l-bottom-cta" id="bottomCta">
+            <span class="l-bottom-icon"><i class="ph ph-sign-in" aria-hidden="true"></i></span>
+            <span class="l-bottom-label">Masuk</span>
+        </a>
+    </nav>
+
+    <script>
+        (function () {
+            const role = sessionStorage.getItem('roleUser');
+            const cta = document.getElementById('navCta');
+            const bottomCta = document.getElementById('bottomCta');
+
+            if (role === 'warga') {
+                cta.textContent = 'Ke portal';
+                cta.href = 'warga.html';
+                if (bottomCta) {
+                    bottomCta.href = 'warga.html';
+                    bottomCta.querySelector('.l-bottom-label').textContent = 'Portal';
+                }
+            }
+
+            if (role === 'petugas') {
+                cta.textContent = 'Ke panel';
+                cta.href = 'admin.html';
+                if (bottomCta) {
+                    bottomCta.href = 'admin.html';
+                    bottomCta.querySelector('.l-bottom-label').textContent = 'Panel';
+                }
+            }
+        })();
+
+        const nav = document.getElementById('nav');
+        const navToggle = document.getElementById('navToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        if (navToggle && navLinks) {
+            navToggle.addEventListener('click', () => {
+                const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+                navToggle.setAttribute('aria-expanded', String(!expanded));
+                navLinks.classList.toggle('open', !expanded);
+            });
+
+            navLinks.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navToggle.setAttribute('aria-expanded', 'false');
+                    navLinks.classList.remove('open');
+                });
+            });
+        }
+
+        new IntersectionObserver(([entry]) => {
+            nav.classList.toggle('solid', !entry.isIntersecting);
+        }).observe(document.getElementById('navSentinel'));
+
+        const sectionIds = ['layanan', 'cara', 'faq'];
+        const navAnchors = Array.from(document.querySelectorAll('.l-links a[data-section], .l-bottom-nav a[data-section]'));
+        const sectionObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const id = entry.target.id;
+                    navAnchors.forEach(a => {
+                        const active = a.dataset.section === id;
+                        a.classList.toggle('active', active);
+                        if (active) {
+                            a.setAttribute('aria-current', 'location');
+                        } else {
+                            a.removeAttribute('aria-current');
+                        }
+                    });
+                }
+            });
+        }, { rootMargin: '-35% 0px -55% 0px' });
+
+        sectionIds.forEach(id => {
+            const sec = document.getElementById(id);
+            if (sec) sectionObserver.observe(sec);
+        });
+
+        const rvObs = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('in');
+                    rvObs.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.12
+        });
+
+        document.querySelectorAll('.rv').forEach(el => {
+            rvObs.observe(el);
+        });
+
+        const ikmTipBtn = document.getElementById('ikmTipBtn');
+        const ikmTooltipText = document.getElementById('ikmTooltipText');
+        if (ikmTipBtn && ikmTooltipText) {
+            const toggleTip = (show) => {
+                ikmTipBtn.setAttribute('aria-expanded', String(show));
+                ikmTooltipText.classList.toggle('visible', show);
+            };
+            ikmTipBtn.addEventListener('click', () => {
+                const isOpen = ikmTipBtn.getAttribute('aria-expanded') === 'true';
+                toggleTip(!isOpen);
+            });
+            ikmTipBtn.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') toggleTip(false);
+            });
+            document.addEventListener('click', (e) => {
+                if (!ikmTipBtn.contains(e.target) && !ikmTooltipText.contains(e.target)) {
+                    toggleTip(false);
+                }
+            });
+        }
+
+        function togglePasswordVisibility(inputId, btn) {
+            const input = document.getElementById(inputId);
+            if (!input || !btn) return;
+            const isHidden = input.type === 'password';
+            input.type = isHidden ? 'text' : 'password';
+            btn.setAttribute('aria-pressed', String(isHidden));
+            btn.setAttribute('aria-label', isHidden ? 'Sembunyikan kata sandi' : 'Tampilkan kata sandi');
+            const icon = btn.querySelector('i');
+            if (icon) {
+                icon.className = isHidden ? 'ph ph-eye-slash' : 'ph ph-eye';
+            }
+        }
+
+        function switchTab(mode) {
+            const isCitizen = mode === 'citizen';
+
+            document.getElementById('tabCitizen').classList.toggle('active', isCitizen);
+            document.getElementById('tabOfficer').classList.toggle('active', !isCitizen);
+
+            document.getElementById('tabCitizen').setAttribute('aria-selected', String(isCitizen));
+            document.getElementById('tabOfficer').setAttribute('aria-selected', String(!isCitizen));
+
+            document.getElementById('citizenSection').style.display = isCitizen ? 'block' : 'none';
+            document.getElementById('officerSection').style.display = isCitizen ? 'none' : 'block';
+        }
+
+        function goOfficer() {
+            switchTab('officer');
+            document.getElementById('masuk').scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+
+        const PROVINSI = {
+            '11': 'Aceh',
+            '12': 'Sumatera Utara',
+            '13': 'Sumatera Barat',
+            '14': 'Riau',
+            '15': 'Jambi',
+            '16': 'Sumatera Selatan',
+            '17': 'Bengkulu',
+            '18': 'Lampung',
+            '19': 'Kep. Bangka Belitung',
+            '21': 'Kep. Riau',
+            '31': 'DKI Jakarta',
+            '32': 'Jawa Barat',
+            '33': 'Jawa Tengah',
+            '34': 'DI Yogyakarta',
+            '35': 'Jawa Timur',
+            '36': 'Banten',
+            '51': 'Bali',
+            '52': 'NTB',
+            '53': 'NTT',
+            '61': 'Kalimantan Barat',
+            '62': 'Kalimantan Tengah',
+            '63': 'Kalimantan Selatan',
+            '64': 'Kalimantan Timur',
+            '65': 'Kalimantan Utara',
+            '71': 'Sulawesi Utara',
+            '72': 'Sulawesi Tengah',
+            '73': 'Sulawesi Selatan',
+            '74': 'Sulawesi Tenggara',
+            '75': 'Gorontalo',
+            '76': 'Sulawesi Barat',
+            '81': 'Maluku',
+            '82': 'Maluku Utara',
+            '91': 'Papua Barat',
+            '94': 'Papua'
+        };
+
+        function formatAndDecodeNik(input) {
+            const digits = input.value.replace(/\D/g, '').slice(0, 16);
+
+            document.getElementById('nikCounter').innerText = digits.length + ' / 16';
+
+            let formatted = digits.slice(0, 4);
+
+            if (digits.length > 4) {
+                formatted += ' ' + digits.slice(4, 6);
+            }
+
+            if (digits.length > 6) {
+                formatted += ' ' + digits.slice(6, 12);
+            }
+
+            if (digits.length > 12) {
+                formatted += ' ' + digits.slice(12, 16);
+            }
+
+            input.value = formatted;
+
+            const badge = document.getElementById('nikBadge');
+
+            if (digits.length >= 2) {
+                const province = PROVINSI[digits.slice(0, 2)] || 'tidak dikenali';
+
+                document.getElementById('nikDecodedText').innerText =
+                    'Wilayah: ' + province;
+
+                badge.style.display = 'block';
+            } else {
+                badge.style.display = 'none';
+            }
+        }
+
+        function formatWibDateTime(date) {
+            return new Intl.DateTimeFormat('id-ID', {
+                day: 'numeric',
+                month: 'short',
+                year: 'numeric',
+                hour: '2-digit',
+                minute: '2-digit',
+                timeZone: 'Asia/Jakarta'
+            }).format(date) + ' WIB';
+        }
+
+        async function loadPublicStats() {
+            const grid = document.getElementById('statsGrid');
+            if (!grid) return;
+            const emptyBox = document.getElementById('statsEmpty');
+            const errorBox = document.getElementById('statsError');
+            const updatedEl = document.getElementById('statsUpdated');
+            const sampleBadge = document.getElementById('statsSampleBadge');
+
+            if (!grid) return;
+
+            grid.hidden = false;
+            grid.setAttribute('aria-busy', 'true');
+            emptyBox.hidden = true;
+            errorBox.hidden = true;
+            sampleBadge.hidden = true;
+            updatedEl.textContent = '';
+
+            ['statTotalLaporan', 'statPersentaseSelesai', 'statRataSla', 'statSkorIkm'].forEach(id => {
+                const node = document.getElementById(id);
+                if (node) node.innerHTML = '<span class="stat-skeleton" aria-hidden="true"></span>';
+            });
+
+            try {
+                const mod = await import('./supabase-client.js');
+                const sb = mod.supabase || window.supabase;
+                if (!sb) throw new Error('Supabase tidak tersedia');
+
+                const [{ data: tickets, error: tErr }, { data: feedbacks, error: fErr }] = await Promise.all([
+                    sb.from('tickets').select('status, created_at, finished_at'),
+                    sb.from('feedback').select('rating')
+                ]);
+
+                if (tErr) throw tErr;
+                if (fErr) throw fErr;
+
+                const list = tickets || [];
+                grid.setAttribute('aria-busy', 'false');
+
+                if (list.length === 0) {
+                    grid.hidden = true;
+                    emptyBox.hidden = false;
+                    updatedEl.textContent = 'Diperbarui ' + formatWibDateTime(new Date());
+                    return;
+                }
+
+                const doneList = list.filter(t => t.status === 'Selesai');
+                const pct = ((doneList.length / list.length) * 100).toFixed(1).replace('.', ',') + '%';
+
+                const durations = doneList
+                    .filter(t => t.created_at && t.finished_at)
+                    .map(t => (new Date(t.finished_at) - new Date(t.created_at)) / 86400000)
+                    .filter(d => Number.isFinite(d) && d >= 0);
+
+                const avgDays = durations.length
+                    ? (durations.reduce((a, b) => a + b, 0) / durations.length).toFixed(1).replace('.', ',') + ' hari'
+                    : 'Belum ada';
+
+                const ratings = (feedbacks || []).map(f => Number(f.rating)).filter(r => r >= 1 && r <= 5);
+                const ikm = ratings.length
+                    ? (ratings.reduce((a, b) => a + b, 0) / ratings.length).toFixed(1).replace('.', ',')
+                    : 'Belum ada';
+
+                document.getElementById('statTotalLaporan').textContent = list.length.toLocaleString('id-ID');
+                document.getElementById('statPersentaseSelesai').textContent = pct;
+                document.getElementById('statRataSla').textContent = avgDays;
+                document.getElementById('statSkorIkm').textContent = ikm;
+                updatedEl.textContent = 'Diperbarui ' + formatWibDateTime(new Date());
+            } catch {
+                grid.setAttribute('aria-busy', 'false');
+                grid.hidden = true;
+                errorBox.hidden = false;
+            }
+        }
+
+        const btnReloadStats = document.getElementById('btnReloadStats');
+        if (btnReloadStats) {
+            btnReloadStats.addEventListener('click', loadPublicStats);
+        }
+        loadPublicStats();
+
+        window.switchTab = switchTab;
+        window.goOfficer = goOfficer;
+        window.formatAndDecodeNik = formatAndDecodeNik;
+        window.togglePasswordVisibility = togglePasswordVisibility;
+    </script>
+
+    <script type="module" src="./auth.js"></script>
+
+</body>
+</html>
